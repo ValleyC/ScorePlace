@@ -1,0 +1,57 @@
+{
+  "train": [
+    "ethernet",
+    "VeriGPU",
+    "isa_npu",
+    "mor1kx",
+    "vga_lcd",
+    "ariane81",
+    "bp_fe38",
+    "bp_be12",
+    "bp68",
+    "bp_multi",
+    "bp_multi57",
+    "swerv_wrapper43"
+  ],
+  "validation": [
+    "dft68",
+    "or1200"
+  ],
+  "test": {
+    "chipbench": [
+      "ariane133",
+      "ariane136",
+      "bp",
+      "bp_be",
+      "bp_fe",
+      "swerv_wrapper"
+    ],
+    "iccad2015": [
+      "superblue7",
+      "superblue10",
+      "superblue16",
+      "superblue18"
+    ]
+  },
+  "seeds": [
+    1001,
+    1002,
+    1003
+  ],
+  "training": {
+    "rounds": 10,
+    "geometry_starts": 4096,
+    "geometry_epochs": 8,
+    "pool_size": 24,
+    "updates": 500,
+    "learning_rate": 3e-05,
+    "batch_size": 8,
+    "path_dropout": 0.1
+  },
+  "evaluation": {
+    "candidates": 16,
+    "budget": 16,
+    "draw_seed": 2001,
+    "start_level": 0.35
+  }
+}

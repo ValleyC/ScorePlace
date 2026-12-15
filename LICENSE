@@ -1,0 +1,12 @@
+ScorePlace Research Artifact License Notice
+
+Copyright (c) 2026 ScorePlace authors. All rights reserved.
+
+This repository is prepared as a research artifact for paper review,
+internal reproduction, and collaborator evaluation. No public
+redistribution, sublicensing, or commercial-use license is granted until
+third-party code clearance is complete.
+
+The network architecture is based on ChipDiffusion. External dependencies,
+model weights, benchmarks, and physical design tools remain subject to
+their respective terms.
